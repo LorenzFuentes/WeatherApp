@@ -53,7 +53,7 @@ export default function HomeScreen() {
     },
     {
       day: "Sunday",
-      temp: "18°",
+      temp: "16°",
       icon: require("../assets/images/day-with-rain.png"),
     },
   ];
